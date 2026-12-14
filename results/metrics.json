@@ -1,0 +1,55 @@
+{
+  "cleaning": {
+    "raw_rows": 541909,
+    "removed_exact_duplicates": 5268,
+    "removed_same_day_cancelled_sales": 789,
+    "removed_cancellation_rows": 9251,
+    "removed_non_positive_quantity": 1336,
+    "removed_non_positive_price": 1176,
+    "removed_non_product_codes": 2327,
+    "clean_rows": 521762,
+    "rows_missing_customer_id_kept": 131354
+  },
+  "eda": {
+    "date_range": [
+      "2010-12-01",
+      "2011-12-09"
+    ],
+    "products": 3899,
+    "uk_revenue_share": 0.847,
+    "top_20pct_products_revenue_share": 0.782,
+    "peak_month": "2011-11",
+    "peak_month_vs_median_month": 1.99,
+    "weekdays_with_no_sales": [
+      "Saturday"
+    ]
+  },
+  "setup": {
+    "products": 200,
+    "train_rows": 7400,
+    "test_rows": 1600,
+    "test_weeks": 8,
+    "test_start": "2011-10-10",
+    "best_params": {
+      "learning_rate": 0.03,
+      "max_iter": 200,
+      "max_leaf_nodes": 7,
+      "min_samples_leaf": 30
+    }
+  },
+  "test_results": {
+    "baseline_last_week": {
+      "wape": 0.6872,
+      "mae_units": 147.04
+    },
+    "baseline_4_week_average": {
+      "wape": 0.5652,
+      "mae_units": 120.92
+    },
+    "gradient_boosting": {
+      "wape": 0.5304,
+      "mae_units": 113.49
+    }
+  },
+  "wape_reduction_vs_best_baseline": 0.0616
+}
